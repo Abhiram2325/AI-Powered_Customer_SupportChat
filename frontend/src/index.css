@@ -1,0 +1,265 @@
+/* GLOBAL STYLES */
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #f4f5fb;
+  color: #222;
+}
+
+body {
+  margin: 0;
+}
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.app-header {
+  padding: 16px 24px;
+  background: #1f2933;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.tabs button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #374151;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.tabs button.active {
+  background: #10b981;
+}
+
+/* MAIN WRAPPER */
+
+.app-main {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* CHAT UI */
+
+.chat-container {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 120px);
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.bubble-row {
+  display: flex;
+  margin: 6px 0;
+}
+
+.user-row {
+  justify-content: flex-end;
+}
+
+.assistant-row {
+  justify-content: flex-start;
+}
+
+.bubble {
+  max-width: 75%;
+  padding: 8px 12px;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.user-bubble {
+  background: #d1fae5;
+  border-bottom-right-radius: 4px;
+}
+
+.assistant-bubble {
+  background: #e5e7eb;
+  border-bottom-left-radius: 4px;
+}
+
+/* INPUT BAR */
+
+.chat-input-bar {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.chat-input-bar textarea {
+  flex: 1;
+  resize: none;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+.chat-input-bar button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.chat-input-bar button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* ADMIN PANEL */
+
+.admin-panel {
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.admin-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 4px;
+}
+
+.admin-form input,
+.admin-form textarea {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+}
+
+.admin-form button {
+  align-self: flex-start;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #10b981;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.list {
+  list-style: none;
+  padding-left: 0;
+  margin: 8px 0 0;
+}
+
+.list li {
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed #e5e7eb;
+  font-size: 0.9rem;
+}
+
+.tags {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.doc-snippet {
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+/* FAQ TOGGLE BUTTON */
+
+.chat-container button:first-child {
+  align-self: flex-start;
+  margin-bottom: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chat-container button:first-child:hover {
+  background: #f9fafb;
+}
+
+/* FAQ LIST */
+
+.faq-list {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.faq-item {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.faq-question {
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.faq-answer {
+  color: #4b5563;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
